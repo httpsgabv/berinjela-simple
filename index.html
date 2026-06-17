@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Berinjela</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="card">
+      <p class="eyebrow" id="eyebrow">You can leave at</p>
+      <h1 class="leave-time" id="leaveTime">--:--</h1>
+      <p class="subtitle" id="subtitle">
+        Add your clock-in to see when you can go home.
+      </p>
+
+      <div class="entries" id="entries"></div>
+      <button type="button" class="ghost" id="addBtn">+ Add entry</button>
+
+      <div class="rules">
+        <label class="field">
+          <span>Workday (net)</span>
+          <input type="time" id="workday" value="08:48" />
+        </label>
+      </div>
+
+      <button type="button" class="ghost danger" id="clearBtn">Clear all</button>
+
+      <footer class="meta" id="meta"></footer>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
